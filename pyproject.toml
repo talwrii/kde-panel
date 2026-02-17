@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kde-panel"
+version = "0.1.0"
+description = "Et kommandolinje-værktøj til at administrere KDE Plasma panel widgets"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["kde", "plasma", "panel", "widgets", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Desktop Environment :: K Desktop Environment (KDE)",
+]
+
+[project.scripts]
+kde-panel = "kde_panel.main:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/kde-panel"
+Repository = "https://github.com/yourusername/kde-panel"
+
+[tool.setuptools]
+packages = ["kde_panel"]
